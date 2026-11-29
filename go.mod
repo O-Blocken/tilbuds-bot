@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/bwmarrin/discordgo v0.29.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 	tjekapi v0.0.0-20260913184007-c74d8fa08fc9
 )
 
