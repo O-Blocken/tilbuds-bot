@@ -3,7 +3,7 @@
 # ---------------------------------------------------------------------------
 # Python: locked PaddleOCR environment (optional OCR enrichment)
 # ---------------------------------------------------------------------------
-FROM ghcr.io/astral-sh/uv:0.13.9 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.10 AS uv
 
 # Python is pinned to 3.13: paddlepaddle publishes wheels only up to cp313, so a
 # newer interpreter cannot install the OCR runtime (see pyproject.toml).
